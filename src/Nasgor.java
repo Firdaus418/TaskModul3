@@ -11,5 +11,8 @@ public class Nasgor {
         int teh = sc.nextInt();
         double total = (hargaNasgor * nasgor) + (teh * hargaTeh);
         System.out.println(total);
+        if (total > 100000) {
+            total = total * 0.9;
+        }
     }
 }
